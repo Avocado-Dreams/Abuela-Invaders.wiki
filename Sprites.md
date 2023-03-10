@@ -14,4 +14,6 @@ Background:
 ![background](https://user-images.githubusercontent.com/125640145/224268640-8543716f-1e52-499e-82ba-998a0e184210.png)
 
 Aguacate peligroso:
-![munición](https://user-images.githubusercontent.com/125288330/224269269-e2aaf3ce-091c-4a89-82b4-bcd100a8e7cd.jpg)
+
+![aguacate](https://user-images.githubusercontent.com/125288330/224269563-f9f9cb47-2b1b-4589-86ff-e944f775d9f9.png)
+
