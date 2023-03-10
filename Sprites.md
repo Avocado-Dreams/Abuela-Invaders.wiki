@@ -9,3 +9,6 @@ Nubes:
 
 ![nube sprite](https://user-images.githubusercontent.com/125288330/224266790-1c7c09cd-dd8c-496e-acd4-302eb94150a8.png)
 
+Background:
+
+![background](https://user-images.githubusercontent.com/125640145/224268640-8543716f-1e52-499e-82ba-998a0e184210.png)
