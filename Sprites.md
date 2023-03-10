@@ -3,11 +3,11 @@ Abuela silla de ruedas
 
 ![abuela3](https://user-images.githubusercontent.com/125640145/224293135-840da760-5418-4e3d-9d89-13b11a6e5648.png)
 
-Abuela:
+Grandma:
 
 ![Abuela sprite](https://user-images.githubusercontent.com/114769409/224267772-2c6e7b71-4fd9-4c8d-8ea9-aafd7f4296ed.png)
 
-Aguacate peligroso:
+Dangerous avocado:
 
 ![aguacate](https://user-images.githubusercontent.com/125288330/224269563-f9f9cb47-2b1b-4589-86ff-e944f775d9f9.png)
 
