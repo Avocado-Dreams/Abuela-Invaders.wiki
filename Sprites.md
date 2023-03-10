@@ -1,6 +1,7 @@
 Abuela:
 
-![Angry grandma](https://user-images.githubusercontent.com/125640145/224263207-0e10d0a5-17ce-450e-8650-5171122cb92b.png)
+![Abuela sprite](https://user-images.githubusercontent.com/114769409/224267772-2c6e7b71-4fd9-4c8d-8ea9-aafd7f4296ed.png)
+
 
 Nubes:
 
