@@ -1,4 +1,4 @@
-# Game Components
+##  Game Components
 - Guard: Clouds
 - Player: Grandma
 - Player weapon: Avocado
