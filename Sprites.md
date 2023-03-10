@@ -1,3 +1,8 @@
+
+Abuela silla de ruedas
+
+![abuela3](https://user-images.githubusercontent.com/125640145/224293135-840da760-5418-4e3d-9d89-13b11a6e5648.png)
+
 Abuela:
 
 ![Abuela sprite](https://user-images.githubusercontent.com/114769409/224267772-2c6e7b71-4fd9-4c8d-8ea9-aafd7f4296ed.png)
@@ -21,7 +26,5 @@ Clouds:
 Background:
 
 ![background](https://user-images.githubusercontent.com/125640145/224268640-8543716f-1e52-499e-82ba-998a0e184210.png)
-
-
 
 
