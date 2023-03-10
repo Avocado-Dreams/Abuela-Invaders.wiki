@@ -4,6 +4,7 @@ Abuela:
 
 Nubes:
 
-![Cloud sprite](https://user-images.githubusercontent.com/114769409/224266571-1ea98993-926b-428a-a5ae-dff234b8435f.png)
+![Cloud_sprite](https://user-images.githubusercontent.com/114769409/224267233-5c85f5a7-e6df-4b1e-98f9-a636dfaee38e.png)
 
 ![nube sprite](https://user-images.githubusercontent.com/125288330/224266790-1c7c09cd-dd8c-496e-acd4-302eb94150a8.png)
+
